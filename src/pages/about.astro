@@ -1,0 +1,174 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  description="Learn about Glenn, a retired Prison Warden providing trusted dog walking services in Northwich, Cheshire."
+  title="About Glenn"
+>
+  <div class="page-header section section-bg">
+    <div class="container text-center">
+      <h1>Meet Glenn</h1>
+      <p class="subtitle">
+        Your trusted local dog walker in Northwich, Cheshire.
+      </p>
+    </div>
+  </div>
+
+  <section class="about-section section">
+    <div class="container container-narrow">
+      <div class="about-content grid-2">
+        <div class="about-text">
+          <h2>From Warden to Walker</h2>
+          <p>
+            Hello! I'm Glenn. After a long and fulfilling career as a Prison
+            Warden, I decided to retire and swap the stressful environment for
+            the great outdoors of Cheshire.
+          </p>
+          <p>
+            Throughout my career, discipline, punctuality, and unwavering
+            responsibility were the cornerstones of my day. Now, I bring those
+            exact same principles to caring for your four-legged family members.
+          </p>
+          <p>
+            I understand that trusting someone with your dog is a big deal. Rest
+            assured, maintaining safety, control, and a calm environment are
+            second nature to me.
+          </p>
+
+          <h3>When I'm not walking dogs...</h3>
+          <p>
+            In my spare time, you'll likely find me on the green. I'm a
+            passionate golfer who loves spending hours perfecting my swing on
+            local Cheshire courses. The patience required for golf translates
+            perfectly into training and walking even the most stubborn of pups!
+          </p>
+        </div>
+
+        <div class="about-image-card">
+          <div class="image-placeholder">
+            <span aria-hidden="true">⛳</span>
+            <p>Glenn</p>
+          </div>
+          <div class="card stats-card">
+            <div class="stat">
+              <span class="number">100%</span>
+              <span class="label">Reliable</span>
+            </div>
+            <div class="stat">
+              <span class="number">Northwich</span>
+              <span class="label">Based</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section section section-bg">
+    <div class="container text-center">
+      <h2>Want to arrange a meet & greet?</h2>
+      <p>
+        I always recommend a free "meet and greet" before the first walk to
+        ensure I'm the right fit for your dog.
+      </p>
+      <a
+        href="/contact"
+        class="btn btn-primary"
+        style="margin-block-start: var(--space-sm);">Contact Me</a
+      >
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    padding: var(--space-xl) 0 var(--space-md);
+    text-align: center;
+  }
+
+  .subtitle {
+    font-size: 1.25rem;
+  }
+
+  .about-content {
+    align-items: center;
+    gap: var(--space-xl) !important;
+  }
+
+  .about-text h2,
+  .about-text h3 {
+    color: var(--color-primary-dark);
+  }
+
+  .about-text h3 {
+    margin-block-start: var(--space-md);
+    font-size: 1.3rem;
+  }
+
+  .about-image-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+
+  .image-placeholder {
+    background-color: var(--color-primary-light);
+    border-radius: var(--radius-md);
+    aspect-ratio: 4/5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .image-placeholder span {
+    font-size: 5rem;
+    margin-bottom: var(--space-sm);
+  }
+
+  .stats-card {
+    display: flex;
+    justify-content: space-around;
+    padding: var(--space-md);
+    margin-block-start: -3rem; /* Overlap effect */
+    position: relative;
+    z-index: 10;
+  }
+
+  .stat {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .stat .number {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-primary);
+  }
+
+  .stat .label {
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+  }
+
+  .text-center {
+    text-align: center;
+  }
+
+  @media (max-width: 767px) {
+    .about-image-card {
+      order: -1;
+      margin-bottom: var(--space-md);
+    }
+  }
+</style>

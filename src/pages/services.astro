@@ -1,0 +1,163 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  description="Dog walking services offered by Glenn in Northwich, Cheshire. Solo walks, group walks, and drop-in visits."
+  title="Services"
+>
+  <div class="page-header section section-bg">
+    <div class="container text-center">
+      <h1>Our Services</h1>
+      <p class="subtitle">
+        Flexible dog walking options tailored to your best friend's needs.
+      </p>
+    </div>
+  </div>
+
+  <section class="services-section section">
+    <div class="container container-narrow">
+      <div class="grid-2">
+        <div class="card service-card">
+          <div class="service-header">
+            <h3>Solo Walks</h3>
+            <span class="price">From £15 / hr</span>
+          </div>
+          <p>
+            Perfect for older dogs, nervous dogs, or those who simply prefer
+            one-on-one attention. Glenn provides dedicated time focused entirely
+            on your dog.
+          </p>
+          <ul class="service-features">
+            <li><span aria-hidden="true">✓</span> Individual attention</li>
+            <li><span aria-hidden="true">✓</span> Tailored pace and route</li>
+            <li><span aria-hidden="true">✓</span> Post-walk towel dry</li>
+            <li><span aria-hidden="true">✓</span> Water bowl refill</li>
+          </ul>
+        </div>
+
+        <div class="card service-card">
+          <div class="service-header">
+            <h3>Group Walks</h3>
+            <span class="price">From £12 / hr</span>
+          </div>
+          <p>
+            Great for socialization and burning off energy! Small, carefully
+            matched groups (max 4 dogs) for safe and fun pack walks.
+          </p>
+          <ul class="service-features">
+            <li><span aria-hidden="true">✓</span> Social interaction</li>
+            <li>
+              <span aria-hidden="true">✓</span> Fun & engaging environments
+            </li>
+            <li><span aria-hidden="true">✓</span> Post-walk towel dry</li>
+            <li>
+              <span aria-hidden="true">✓</span> Pick up and drop off included
+            </li>
+          </ul>
+        </div>
+
+        <div class="card service-card">
+          <div class="service-header">
+            <h3>Puppy Visits & Drop-ins</h3>
+            <span class="price">From £10 / 30m</span>
+          </div>
+          <p>
+            For puppies not yet able to go on long walks, or older dogs needing
+            a quick potty break and some tender loving care while you're at
+            work.
+          </p>
+          <ul class="service-features">
+            <li><span aria-hidden="true">✓</span> Feeding & fresh water</li>
+            <li><span aria-hidden="true">✓</span> Garden playtime</li>
+            <li>
+              <span aria-hidden="true">✓</span> Basic command reinforcement
+            </li>
+            <li><span aria-hidden="true">✓</span> Lots of cuddles</li>
+          </ul>
+        </div>
+
+        <div class="card service-card info-card">
+          <h3>Custom Requirements?</h3>
+          <p>
+            Every dog is unique. If your dog has specific behavioral needs,
+            medical requirements, or unusual schedules, let's talk.
+          </p>
+          <a
+            href="/contact"
+            class="btn btn-secondary"
+            style="margin-block-start: var(--space-sm);">Contact Glenn</a
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    padding: var(--space-xl) 0 var(--space-md);
+    text-align: center;
+  }
+
+  .subtitle {
+    font-size: 1.25rem;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .service-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .service-header {
+    align-items: flex-start;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--space-sm);
+    padding-bottom: var(--space-xs);
+  }
+
+  .service-header h3 {
+    margin-bottom: 0;
+  }
+
+  .price {
+    background: var(--color-primary-light);
+    border-radius: var(--radius-sm);
+    color: var(--color-white);
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 2px 8px;
+  }
+
+  .service-features {
+    list-style: none;
+    margin-block-start: auto;
+    padding-top: var(--space-md);
+  }
+
+  .service-features li {
+    color: var(--color-text-light);
+    font-size: 0.95rem;
+    margin-bottom: var(--space-xs);
+  }
+
+  .info-card {
+    background-color: var(--color-primary-dark);
+    color: var(--color-white);
+  }
+
+  .info-card h3 {
+    color: var(--color-secondary);
+  }
+
+  .info-card p {
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .text-center {
+    text-align: center;
+  }
+</style>

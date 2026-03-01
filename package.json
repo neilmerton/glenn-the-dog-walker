@@ -1,0 +1,18 @@
+{
+  "name": "glenn-the-dog-walker",
+  "type": "module",
+  "version": "1.0.0",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev": "astro dev --open",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/netlify": "^6.6.4",
+    "@astrojs/sitemap": "^3.7.0",
+    "astro": "^5.18.0",
+    "astro-icon": "^1.1.5"
+  }
+}
